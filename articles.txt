@@ -1,0 +1,5 @@
+- https://infosecwriteups.com/getting-ready-for-pnpt-my-study-plan-and-prep-strategy-fcfc9b60fb77
+- https://github.com/peterrakolcza/PNPT-study-guide
+- https://n3nu.medium.com/pnpt-exam-preparation-experience-b5af51c479db
+- https://tcm-sec.com/how-to-pass-the-pnpt-exam-first-time/
+
